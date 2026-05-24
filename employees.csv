@@ -1,0 +1,501 @@
+employee_id,first_name,last_name,email,department,job_title,hire_date,salary,bonus_pct,manager_id,location,is_remote
+EMP0001,Kevin,Carter,kevin.carter@company.com,Data,Analytics Manager,2025-04-27,184604,20,,Denver,0
+EMP0002,Michael,Hernandez,michael.hernandez@company.com,Legal,Specialist,2019-10-06,46429,15,,Austin,0
+EMP0003,Kenneth,Hill,kenneth.hill@company.com,Marketing,Brand Manager,2020-08-01,98437,5,,Remote,0
+EMP0004,Katherine,Hall,katherine.hall@company.com,Operations,Director,2012-03-13,97409,5,,Seattle,1
+EMP0005,Carolyn,Hall,carolyn.hall@company.com,Legal,Senior Manager,2017-09-08,242597,10,,Austin,1
+EMP0006,Donna,Jackson,donna.jackson@company.com,Support,Senior Manager,2021-07-18,102199,25,,Seattle,1
+EMP0007,Emily,Davis,emily.davis@company.com,Sales,Sales Rep,2011-03-12,239277,0,,Austin,0
+EMP0008,Mark,Nelson,mark.nelson@company.com,Legal,Associate,2017-10-05,225629,15,,Denver,1
+EMP0009,Amanda,Jackson,amanda.jackson@company.com,Finance,Associate,2015-07-17,238169,0,,Chicago,0
+EMP0010,Rachel,Rivera,rachel.rivera@company.com,Legal,Manager,2025-09-06,108600,5,,New York,0
+EMP0011,James,Nguyen,james.nguyen@company.com,Sales,Sales Rep,2023-09-23,232358,10,,New York,1
+EMP0012,Andrew,Johnson,andrew.johnson@company.com,HR,Associate,2012-07-20,122521,10,,Seattle,0
+EMP0013,Charles,Wilson,charles.wilson@company.com,Data,Data Scientist,2017-07-24,124725,5,,Chicago,0
+EMP0014,Laura,Mitchell,laura.mitchell@company.com,HR,Director,2025-01-15,248239,0,,Remote,0
+EMP0015,Samantha,Hill,samantha.hill@company.com,Finance,Associate,2019-03-11,80167,25,,Denver,1
+EMP0016,Amanda,Ramirez,amanda.ramirez@company.com,Product,Director,2012-02-06,216791,20,,Denver,1
+EMP0017,David,Wright,david.wright@company.com,Legal,Director,2021-07-24,71663,5,,Remote,0
+EMP0018,Richard,Martin,richard.martin@company.com,Legal,Senior Manager,2014-03-05,178431,5,,Denver,1
+EMP0019,Mary,Sanchez,mary.sanchez@company.com,HR,Associate,2021-09-13,75246,25,,Chicago,0
+EMP0020,Carolyn,Wright,carolyn.wright@company.com,HR,Senior Manager,2013-08-20,71640,0,,Seattle,0
+EMP0021,Katherine,Nelson,katherine.nelson@company.com,Operations,Specialist,2018-08-18,234749,25,,Remote,1
+EMP0022,David,Young,david.young@company.com,Finance,Specialist,2014-10-27,153605,25,,Denver,0
+EMP0023,Steven,Perez,steven.perez@company.com,Engineering,Senior Engineer,2015-08-02,65665,10,,Denver,0
+EMP0024,Matthew,Garcia,matthew.garcia@company.com,Sales,Account Executive,2016-08-11,198234,5,,Austin,0
+EMP0025,Steven,Taylor,steven.taylor@company.com,Finance,Senior Manager,2021-04-03,201576,25,,Austin,0
+EMP0026,Patricia,Miller,patricia.miller@company.com,Data,Data Analyst,2018-04-22,226345,20,,Chicago,0
+EMP0027,Christine,Mitchell,christine.mitchell@company.com,Data,ML Engineer,2016-05-23,54277,15,,New York,0
+EMP0028,Richard,Jones,richard.jones@company.com,Data,Data Analyst,2024-11-17,188168,0,,Seattle,1
+EMP0029,Matthew,Jones,matthew.jones@company.com,Finance,Associate,2011-09-24,213944,15,,Remote,0
+EMP0030,Charles,Rodriguez,charles.rodriguez@company.com,Finance,Specialist,2017-11-11,211019,0,,Seattle,0
+EMP0031,Richard,Perez,richard.perez@company.com,Sales,Sales Manager,2018-11-27,96362,15,,Austin,0
+EMP0032,David,Williams,david.williams@company.com,HR,Associate,2019-10-17,179791,5,,Remote,0
+EMP0033,Kenneth,Perez,kenneth.perez@company.com,Product,Director,2013-05-03,238583,20,,Austin,0
+EMP0034,Deborah,Williams,deborah.williams@company.com,Legal,Manager,2014-04-02,47842,15,,Austin,0
+EMP0035,Katherine,Flores,katherine.flores@company.com,Legal,Senior Manager,2012-06-05,76749,20,,Chicago,0
+EMP0036,Elizabeth,Gonzalez,elizabeth.gonzalez@company.com,Product,Senior Manager,2016-05-18,225470,25,,Remote,1
+EMP0037,Brenda,White,brenda.white@company.com,Operations,Associate,2019-10-12,227753,15,,New York,0
+EMP0038,Nancy,Johnson,nancy.johnson@company.com,Operations,Specialist,2011-03-05,92214,10,,Seattle,0
+EMP0039,Jessica,Carter,jessica.carter@company.com,Product,Specialist,2022-03-07,246298,5,,Denver,1
+EMP0040,Patricia,Garcia,patricia.garcia@company.com,Engineering,Staff Engineer,2018-10-04,212990,0,,Denver,0
+EMP0041,Joseph,Ramirez,joseph.ramirez@company.com,Sales,VP Sales,2010-03-19,105661,15,,Denver,1
+EMP0042,Ashley,Mitchell,ashley.mitchell@company.com,Sales,Sales Manager,2023-10-03,205939,15,,Chicago,0
+EMP0043,Steven,Flores,steven.flores@company.com,Support,Senior Manager,2010-10-25,140345,5,,Chicago,1
+EMP0044,Rachel,Martin,rachel.martin@company.com,Support,Senior Manager,2016-02-14,166718,20,,Austin,0
+EMP0045,Samantha,White,samantha.white@company.com,Sales,Sales Rep,2016-11-24,174860,10,,Seattle,0
+EMP0046,David,Thomas,david.thomas@company.com,Finance,Director,2010-04-14,142755,15,,New York,1
+EMP0047,Michelle,Carter,michelle.carter@company.com,Product,Associate,2016-08-25,201576,5,,Chicago,1
+EMP0048,Sandra,Mitchell,sandra.mitchell@company.com,HR,Senior Manager,2013-01-28,151345,25,,Chicago,1
+EMP0049,Nancy,Taylor,nancy.taylor@company.com,Support,Associate,2023-05-11,105289,5,,Remote,1
+EMP0050,Matthew,Sanchez,matthew.sanchez@company.com,Sales,Director Sales,2021-04-23,56922,15,,Chicago,1
+EMP0051,Linda,Miller,linda.miller@company.com,Support,Director,2019-07-12,236256,10,EMP0048,Remote,0
+EMP0052,Ashley,Roberts,ashley.roberts@company.com,Engineering,Senior Engineer,2024-03-25,108986,0,EMP0006,Denver,1
+EMP0053,Dorothy,Taylor,dorothy.taylor@company.com,Engineering,Staff Engineer,2015-03-17,154236,20,EMP0037,Remote,1
+EMP0054,Laura,Hernandez,laura.hernandez@company.com,Finance,Manager,2020-03-25,70946,20,EMP0013,New York,0
+EMP0055,Jessica,Lee,jessica.lee@company.com,Operations,Director,2021-12-10,229448,25,EMP0002,Denver,1
+EMP0056,Patricia,Walker,patricia.walker@company.com,Engineering,Software Engineer,2019-06-02,248570,25,EMP0041,Chicago,0
+EMP0057,Paul,Campbell,paul.campbell@company.com,HR,Senior Manager,2022-05-13,159594,20,EMP0018,New York,1
+EMP0058,John,Scott,john.scott@company.com,Engineering,Tech Lead,2022-11-21,89398,20,EMP0010,New York,1
+EMP0059,Stephanie,Flores,stephanie.flores@company.com,Data,Analytics Manager,2022-12-23,176581,5,EMP0014,New York,0
+EMP0060,William,Johnson,william.johnson@company.com,Finance,Associate,2023-09-26,94713,20,EMP0040,Remote,0
+EMP0061,Samantha,Wilson,samantha.wilson@company.com,Legal,Specialist,2015-05-09,241731,5,EMP0022,New York,1
+EMP0062,Elizabeth,Rivera,elizabeth.rivera@company.com,Marketing,Marketing Analyst,2011-02-07,235192,0,EMP0035,New York,0
+EMP0063,Jessica,Baker,jessica.baker@company.com,Support,Associate,2012-01-05,159394,25,EMP0005,Remote,1
+EMP0064,Emily,Walker,emily.walker@company.com,Support,Senior Manager,2011-02-05,225219,10,EMP0027,Remote,0
+EMP0065,Jennifer,Sanchez,jennifer.sanchez@company.com,Legal,Director,2012-08-04,54191,25,EMP0039,Remote,0
+EMP0066,William,Hernandez,william.hernandez@company.com,Data,Data Engineer,2020-05-04,108684,15,EMP0001,New York,0
+EMP0067,Kenneth,Torres,kenneth.torres@company.com,Support,Specialist,2015-08-08,167321,0,EMP0021,Austin,0
+EMP0068,Stephanie,Wright,stephanie.wright@company.com,Product,Senior Manager,2014-07-16,75054,5,EMP0029,Seattle,1
+EMP0069,Elizabeth,Flores,elizabeth.flores@company.com,Data,Data Scientist,2010-05-08,67196,25,EMP0021,New York,0
+EMP0070,Ashley,Baker,ashley.baker@company.com,Operations,Specialist,2010-10-20,176626,0,EMP0046,Chicago,0
+EMP0071,Donna,Flores,donna.flores@company.com,Marketing,CMO,2025-12-20,63815,20,EMP0029,Remote,1
+EMP0072,Nancy,Garcia,nancy.garcia@company.com,Legal,Senior Manager,2017-01-17,232644,25,EMP0047,Remote,0
+EMP0073,Carolyn,Jackson,carolyn.jackson@company.com,Marketing,Marketing Analyst,2011-10-20,94205,15,EMP0010,Remote,0
+EMP0074,Katherine,Jackson,katherine.jackson@company.com,Engineering,Staff Engineer,2021-08-11,220956,15,EMP0029,Denver,0
+EMP0075,Emily,King,emily.king@company.com,Data,Data Analyst,2016-06-08,45209,20,EMP0018,Chicago,0
+EMP0076,Carolyn,Hall,carolyn.hall@company.com,Sales,Sales Manager,2025-10-28,202749,5,EMP0002,Remote,0
+EMP0077,John,Jones,john.jones@company.com,Product,Manager,2016-11-04,148330,15,EMP0027,New York,1
+EMP0078,Stephanie,Carter,stephanie.carter@company.com,Engineering,Senior Engineer,2014-07-21,133701,25,EMP0016,Chicago,0
+EMP0079,Amanda,Roberts,amanda.roberts@company.com,Finance,Director,2022-07-11,93835,15,EMP0009,Seattle,0
+EMP0080,Samantha,Jones,samantha.jones@company.com,HR,Associate,2015-08-08,183350,25,EMP0014,Remote,1
+EMP0081,Barbara,Hill,barbara.hill@company.com,Finance,Manager,2014-04-17,227114,10,EMP0007,Seattle,1
+EMP0082,Richard,Green,richard.green@company.com,Marketing,CMO,2024-02-04,117164,15,EMP0042,Remote,0
+EMP0083,Brian,Nelson,brian.nelson@company.com,Engineering,Senior Engineer,2023-10-28,204789,0,EMP0010,Seattle,1
+EMP0084,Richard,Allen,richard.allen@company.com,Support,Associate,2018-01-05,102359,0,EMP0008,Austin,0
+EMP0085,Carol,Ramirez,carol.ramirez@company.com,Finance,Specialist,2019-05-14,200824,25,EMP0036,Remote,0
+EMP0086,Mary,Jones,mary.jones@company.com,Data,Data Scientist,2025-05-09,233006,5,EMP0016,Remote,0
+EMP0087,Thomas,Perez,thomas.perez@company.com,Support,Associate,2015-08-26,184194,0,EMP0007,Chicago,0
+EMP0088,Karen,Baker,karen.baker@company.com,Marketing,Content Manager,2020-05-09,124089,0,EMP0002,Remote,0
+EMP0089,Joseph,Hernandez,joseph.hernandez@company.com,HR,Manager,2021-09-02,50932,5,EMP0024,Denver,1
+EMP0090,Michael,Wilson,michael.wilson@company.com,Operations,Specialist,2017-05-05,70680,0,EMP0003,Chicago,0
+EMP0091,George,Sanchez,george.sanchez@company.com,Engineering,Staff Engineer,2018-03-18,197119,20,EMP0045,Seattle,0
+EMP0092,Paul,Robinson,paul.robinson@company.com,Product,Senior Manager,2012-09-28,191472,15,EMP0002,Chicago,1
+EMP0093,William,Robinson,william.robinson@company.com,Data,Data Engineer,2022-06-04,91084,10,EMP0040,New York,1
+EMP0094,Stephanie,Johnson,stephanie.johnson@company.com,Operations,Director,2022-01-16,47221,20,EMP0046,Seattle,0
+EMP0095,Jessica,Brown,jessica.brown@company.com,Data,Data Analyst,2019-02-23,109286,20,EMP0015,Denver,1
+EMP0096,Anthony,Moore,anthony.moore@company.com,Marketing,Marketing Analyst,2021-06-10,107700,10,EMP0024,Chicago,1
+EMP0097,Christine,Garcia,christine.garcia@company.com,Support,Specialist,2018-02-21,82388,5,EMP0005,Austin,0
+EMP0098,Paul,Harris,paul.harris@company.com,Data,ML Engineer,2018-03-18,71739,15,EMP0016,Chicago,1
+EMP0099,Stephanie,Hill,stephanie.hill@company.com,Marketing,Content Manager,2013-08-28,225761,5,EMP0041,New York,0
+EMP0100,Susan,Moore,susan.moore@company.com,Product,Associate,2010-03-24,83097,20,EMP0047,Remote,0
+EMP0101,Amanda,Perez,amanda.perez@company.com,Data,Data Analyst,2018-12-07,163625,5,EMP0039,Seattle,1
+EMP0102,Laura,Lee,laura.lee@company.com,Support,Associate,2018-10-19,228695,15,EMP0027,Seattle,0
+EMP0103,Katherine,Lopez,katherine.lopez@company.com,Legal,Manager,2014-04-18,92858,5,EMP0019,Austin,0
+EMP0104,Donald,Campbell,donald.campbell@company.com,Legal,Associate,2020-11-20,204114,10,EMP0019,New York,1
+EMP0105,Donald,Gonzalez,donald.gonzalez@company.com,Engineering,Software Engineer,2023-06-22,157991,0,EMP0043,Austin,1
+EMP0106,Andrew,Rodriguez,andrew.rodriguez@company.com,HR,Specialist,2018-06-27,104469,10,EMP0013,New York,0
+EMP0107,Joshua,Rivera,joshua.rivera@company.com,Finance,Manager,2017-02-27,78600,20,EMP0023,Chicago,1
+EMP0108,Melissa,Wright,melissa.wright@company.com,Engineering,VP Engineering,2020-05-06,123872,10,EMP0020,Chicago,1
+EMP0109,Dorothy,Perez,dorothy.perez@company.com,Product,Director,2023-04-11,151565,10,EMP0012,Austin,1
+EMP0110,Dorothy,Wilson,dorothy.wilson@company.com,Sales,VP Sales,2011-07-17,146667,5,EMP0016,Austin,1
+EMP0111,Paul,Roberts,paul.roberts@company.com,Engineering,Tech Lead,2024-07-25,228135,5,EMP0037,New York,1
+EMP0112,Donna,Thompson,donna.thompson@company.com,HR,Specialist,2025-03-20,216551,20,EMP0030,Denver,1
+EMP0113,Carol,Roberts,carol.roberts@company.com,Product,Specialist,2017-11-08,66774,20,EMP0044,Denver,0
+EMP0114,Linda,Torres,linda.torres@company.com,Finance,Senior Manager,2023-09-25,54951,20,EMP0019,Chicago,0
+EMP0115,Emily,Nelson,emily.nelson@company.com,Operations,Director,2018-11-25,143005,20,EMP0008,Seattle,0
+EMP0116,John,Davis,john.davis@company.com,Sales,Sales Rep,2023-05-27,190550,25,EMP0017,Remote,0
+EMP0117,Barbara,Moore,barbara.moore@company.com,Operations,Associate,2018-06-25,159015,20,EMP0039,Denver,0
+EMP0118,Kevin,Scott,kevin.scott@company.com,Engineering,Staff Engineer,2013-10-01,231199,15,EMP0019,Austin,0
+EMP0119,Barbara,Sanchez,barbara.sanchez@company.com,Product,Senior Manager,2015-11-11,212626,5,EMP0020,Seattle,0
+EMP0120,Paul,Sanchez,paul.sanchez@company.com,HR,Director,2010-08-23,204189,10,EMP0036,Chicago,0
+EMP0121,Mark,Hall,mark.hall@company.com,Support,Associate,2018-03-12,161739,0,EMP0026,New York,1
+EMP0122,Laura,Torres,laura.torres@company.com,Engineering,Staff Engineer,2020-05-02,247215,0,EMP0009,Chicago,1
+EMP0123,William,Wilson,william.wilson@company.com,Operations,Specialist,2010-11-15,172641,5,EMP0032,Remote,1
+EMP0124,Carolyn,Nguyen,carolyn.nguyen@company.com,Sales,VP Sales,2019-03-03,181897,20,EMP0044,Remote,0
+EMP0125,Susan,Rodriguez,susan.rodriguez@company.com,Engineering,Senior Engineer,2022-01-26,129792,0,EMP0047,Seattle,1
+EMP0126,David,Clark,david.clark@company.com,Product,Senior Manager,2014-07-12,207221,15,EMP0046,Austin,1
+EMP0127,Matthew,Garcia,matthew.garcia@company.com,Product,Manager,2014-06-22,124698,25,EMP0020,Chicago,1
+EMP0128,William,Lewis,william.lewis@company.com,Data,ML Engineer,2010-03-17,138768,10,EMP0032,Austin,1
+EMP0129,John,Jones,john.jones@company.com,Support,Director,2023-03-22,81988,5,EMP0015,Chicago,1
+EMP0130,Thomas,Walker,thomas.walker@company.com,Support,Senior Manager,2013-11-12,186931,5,EMP0032,New York,0
+EMP0131,James,Sanchez,james.sanchez@company.com,Engineering,Software Engineer,2020-07-24,244288,25,EMP0002,Chicago,1
+EMP0132,Christine,Wright,christine.wright@company.com,Data,Data Analyst,2020-04-10,110148,0,EMP0026,Remote,0
+EMP0133,Amanda,Harris,amanda.harris@company.com,HR,Director,2013-07-18,163950,25,EMP0003,Chicago,0
+EMP0134,John,Lopez,john.lopez@company.com,Engineering,Software Engineer,2013-04-07,59133,25,EMP0030,Austin,0
+EMP0135,Laura,Davis,laura.davis@company.com,Support,Senior Manager,2023-01-15,196322,15,EMP0032,Chicago,0
+EMP0136,Lisa,Garcia,lisa.garcia@company.com,Product,Specialist,2022-08-23,121322,25,EMP0012,New York,0
+EMP0137,Andrew,Rivera,andrew.rivera@company.com,Marketing,CMO,2011-10-27,126550,15,EMP0039,Denver,0
+EMP0138,Brenda,Ramirez,brenda.ramirez@company.com,Support,Specialist,2023-01-06,71887,15,EMP0041,New York,0
+EMP0139,Brian,Hill,brian.hill@company.com,HR,Associate,2016-06-27,122817,0,EMP0049,Remote,1
+EMP0140,Deborah,Taylor,deborah.taylor@company.com,Marketing,Marketing Director,2019-08-01,117784,25,EMP0007,Seattle,0
+EMP0141,Karen,Walker,karen.walker@company.com,Sales,Sales Rep,2016-09-19,194894,10,EMP0043,Austin,1
+EMP0142,Matthew,Sanchez,matthew.sanchez@company.com,Operations,Specialist,2023-04-02,127292,25,EMP0018,Remote,1
+EMP0143,Anthony,Rivera,anthony.rivera@company.com,HR,Director,2016-10-21,202804,15,EMP0042,Remote,1
+EMP0144,William,Thompson,william.thompson@company.com,Operations,Senior Manager,2019-04-12,163976,0,EMP0023,New York,0
+EMP0145,Joseph,Sanchez,joseph.sanchez@company.com,Legal,Director,2013-08-11,193704,25,EMP0002,Denver,0
+EMP0146,Donald,Martinez,donald.martinez@company.com,Operations,Director,2020-09-24,172565,25,EMP0014,Chicago,0
+EMP0147,Samantha,Anderson,samantha.anderson@company.com,Product,Manager,2017-11-10,135765,15,EMP0043,New York,0
+EMP0148,Donald,King,donald.king@company.com,Support,Associate,2011-02-03,243329,5,EMP0012,Denver,1
+EMP0149,Emily,Ramirez,emily.ramirez@company.com,Engineering,Software Engineer,2021-04-17,49388,10,EMP0044,Austin,1
+EMP0150,Nancy,White,nancy.white@company.com,Support,Manager,2016-05-02,83797,5,EMP0032,Remote,0
+EMP0151,Kevin,Martin,kevin.martin@company.com,Product,Director,2020-01-26,179708,15,EMP0018,Austin,0
+EMP0152,Carolyn,Clark,carolyn.clark@company.com,Engineering,Staff Engineer,2010-04-06,131093,5,EMP0037,New York,0
+EMP0153,Joshua,Green,joshua.green@company.com,Finance,Associate,2012-09-03,97741,25,EMP0020,Austin,0
+EMP0154,Daniel,Adams,daniel.adams@company.com,Legal,Director,2022-10-24,213925,20,EMP0007,Remote,0
+EMP0155,Katherine,Jackson,katherine.jackson@company.com,Engineering,Software Engineer,2017-03-24,56602,0,EMP0007,Denver,1
+EMP0156,Jennifer,Rodriguez,jennifer.rodriguez@company.com,Finance,Senior Manager,2016-06-07,146187,15,EMP0042,Seattle,0
+EMP0157,Timothy,Roberts,timothy.roberts@company.com,Data,Data Engineer,2018-09-16,179953,0,EMP0036,Seattle,0
+EMP0158,Barbara,Jackson,barbara.jackson@company.com,Marketing,Brand Manager,2021-03-03,206606,5,EMP0032,Austin,1
+EMP0159,Kenneth,White,kenneth.white@company.com,HR,Director,2010-02-18,237262,15,EMP0043,Austin,0
+EMP0160,Mary,Wilson,mary.wilson@company.com,Finance,Director,2014-01-25,153412,10,EMP0015,Austin,1
+EMP0161,Deborah,Ramirez,deborah.ramirez@company.com,Sales,Sales Manager,2016-07-17,90749,25,EMP0016,Denver,1
+EMP0162,Melissa,Nelson,melissa.nelson@company.com,Legal,Director,2019-08-20,66849,10,EMP0018,Denver,1
+EMP0163,Joseph,Williams,joseph.williams@company.com,Finance,Specialist,2013-09-20,141768,15,EMP0036,New York,0
+EMP0164,William,Lewis,william.lewis@company.com,Legal,Manager,2017-05-18,156172,15,EMP0022,Seattle,1
+EMP0165,Susan,Wilson,susan.wilson@company.com,Product,Senior Manager,2013-09-28,91779,5,EMP0038,Seattle,0
+EMP0166,Karen,Nelson,karen.nelson@company.com,Product,Specialist,2023-05-08,115338,25,EMP0046,Denver,1
+EMP0167,Robert,Sanchez,robert.sanchez@company.com,Operations,Manager,2011-05-18,202581,15,EMP0042,New York,0
+EMP0168,Thomas,Torres,thomas.torres@company.com,Sales,VP Sales,2021-09-25,53138,25,EMP0040,Austin,1
+EMP0169,George,Robinson,george.robinson@company.com,Marketing,CMO,2021-02-27,194825,5,EMP0048,Denver,1
+EMP0170,Angela,Taylor,angela.taylor@company.com,Support,Director,2016-04-18,64030,20,EMP0020,Denver,0
+EMP0171,Susan,Nelson,susan.nelson@company.com,Product,Senior Manager,2019-11-05,132340,0,EMP0008,Remote,0
+EMP0172,Patricia,White,patricia.white@company.com,Sales,Sales Rep,2016-03-28,119670,5,EMP0028,Denver,0
+EMP0173,Kevin,Carter,kevin.carter@company.com,Sales,VP Sales,2022-01-21,198029,0,EMP0010,Denver,0
+EMP0174,Emily,Wright,emily.wright@company.com,HR,Specialist,2023-02-03,85576,10,EMP0036,Austin,0
+EMP0175,Amanda,King,amanda.king@company.com,Finance,Specialist,2021-09-26,90847,20,EMP0024,Remote,0
+EMP0176,Christine,Robinson,christine.robinson@company.com,Legal,Senior Manager,2019-01-06,104678,15,EMP0015,Chicago,1
+EMP0177,Nancy,Hernandez,nancy.hernandez@company.com,Sales,VP Sales,2020-08-17,50408,15,EMP0027,Remote,0
+EMP0178,Melissa,Lee,melissa.lee@company.com,Data,Data Engineer,2022-01-26,127741,25,EMP0030,Austin,1
+EMP0179,Patricia,White,patricia.white@company.com,Engineering,Software Engineer,2010-03-28,217340,5,EMP0030,Seattle,1
+EMP0180,Melissa,Martinez,melissa.martinez@company.com,HR,Specialist,2025-02-09,157602,25,EMP0032,Remote,0
+EMP0181,Ashley,Mitchell,ashley.mitchell@company.com,Legal,Manager,2015-01-27,214269,25,EMP0031,Chicago,1
+EMP0182,Michael,White,michael.white@company.com,Finance,Associate,2022-10-03,228925,5,EMP0013,Remote,0
+EMP0183,Thomas,Harris,thomas.harris@company.com,Legal,Specialist,2016-05-12,194486,20,EMP0009,Denver,0
+EMP0184,Donna,Garcia,donna.garcia@company.com,Marketing,Marketing Analyst,2023-03-09,76316,15,EMP0050,Chicago,0
+EMP0185,Carolyn,Perez,carolyn.perez@company.com,Support,Director,2013-03-17,51608,10,EMP0002,Remote,1
+EMP0186,Emily,Brown,emily.brown@company.com,Data,Data Scientist,2020-08-27,141306,15,EMP0013,Denver,1
+EMP0187,Robert,Johnson,robert.johnson@company.com,HR,Senior Manager,2012-06-01,60102,15,EMP0014,New York,0
+EMP0188,Patricia,Rodriguez,patricia.rodriguez@company.com,Product,Manager,2014-10-12,51182,10,EMP0048,Chicago,0
+EMP0189,Sarah,Harris,sarah.harris@company.com,Support,Associate,2014-04-14,184550,15,EMP0011,Chicago,1
+EMP0190,Deborah,Williams,deborah.williams@company.com,Legal,Manager,2010-08-10,181608,5,EMP0043,Remote,0
+EMP0191,Brenda,Rodriguez,brenda.rodriguez@company.com,Product,Manager,2020-10-18,107305,0,EMP0032,New York,1
+EMP0192,Christine,Thompson,christine.thompson@company.com,HR,Senior Manager,2023-06-09,66862,20,EMP0008,New York,1
+EMP0193,Nicole,Campbell,nicole.campbell@company.com,Engineering,Software Engineer,2014-06-25,206781,5,EMP0045,New York,0
+EMP0194,Samantha,Nguyen,samantha.nguyen@company.com,Engineering,Tech Lead,2021-04-12,238287,10,EMP0018,Remote,1
+EMP0195,Lisa,Wright,lisa.wright@company.com,Support,Associate,2024-04-22,180117,20,EMP0050,Denver,0
+EMP0196,Dorothy,Clark,dorothy.clark@company.com,Product,Associate,2012-05-26,169424,25,EMP0021,Seattle,0
+EMP0197,Stephanie,Thompson,stephanie.thompson@company.com,Support,Senior Manager,2018-03-10,169374,15,EMP0009,Seattle,1
+EMP0198,Deborah,Jackson,deborah.jackson@company.com,Data,Data Analyst,2010-01-21,201123,20,EMP0037,Remote,0
+EMP0199,Deborah,Mitchell,deborah.mitchell@company.com,Sales,Sales Manager,2021-08-26,143948,20,EMP0016,Denver,1
+EMP0200,Angela,Wilson,angela.wilson@company.com,Support,Manager,2015-06-22,245411,5,EMP0043,Chicago,0
+EMP0201,William,Lopez,william.lopez@company.com,Operations,Specialist,2025-06-23,224586,5,EMP0018,Chicago,0
+EMP0202,Sarah,Nguyen,sarah.nguyen@company.com,Marketing,Marketing Analyst,2016-10-22,67442,20,EMP0014,New York,1
+EMP0203,David,Jackson,david.jackson@company.com,Support,Specialist,2024-09-21,238174,20,EMP0009,Austin,1
+EMP0204,Betty,Baker,betty.baker@company.com,Sales,VP Sales,2015-09-14,48355,20,EMP0018,Denver,1
+EMP0205,Lisa,Moore,lisa.moore@company.com,Operations,Associate,2023-03-23,240167,10,EMP0004,Austin,0
+EMP0206,Betty,Gonzalez,betty.gonzalez@company.com,Marketing,Marketing Director,2025-11-25,189392,25,EMP0003,Austin,1
+EMP0207,Paul,Green,paul.green@company.com,Operations,Specialist,2015-07-18,128596,20,EMP0028,New York,0
+EMP0208,Charles,Rivera,charles.rivera@company.com,Operations,Manager,2024-08-02,243502,15,EMP0041,Seattle,1
+EMP0209,Dorothy,Brown,dorothy.brown@company.com,Sales,Sales Rep,2015-11-10,227990,0,EMP0022,Remote,1
+EMP0210,Steven,Thomas,steven.thomas@company.com,Product,Senior Manager,2019-05-13,217959,25,EMP0050,New York,0
+EMP0211,David,Perez,david.perez@company.com,Engineering,Software Engineer,2022-04-07,121995,20,EMP0036,New York,1
+EMP0212,Carol,Hall,carol.hall@company.com,Legal,Manager,2021-10-27,45120,15,EMP0017,Seattle,1
+EMP0213,Amanda,Hernandez,amanda.hernandez@company.com,Marketing,Marketing Analyst,2025-10-01,116957,0,EMP0014,New York,1
+EMP0214,Richard,Smith,richard.smith@company.com,Sales,Account Executive,2020-05-18,218849,15,EMP0021,New York,1
+EMP0215,Sarah,Sanchez,sarah.sanchez@company.com,Engineering,VP Engineering,2022-12-19,117352,10,EMP0024,Remote,0
+EMP0216,Robert,Hernandez,robert.hernandez@company.com,HR,Senior Manager,2018-03-06,82070,20,EMP0029,Denver,0
+EMP0217,Lisa,Scott,lisa.scott@company.com,Product,Manager,2023-09-19,77955,15,EMP0016,Austin,0
+EMP0218,John,Davis,john.davis@company.com,Support,Manager,2017-02-02,186621,25,EMP0001,Chicago,0
+EMP0219,Elizabeth,Campbell,elizabeth.campbell@company.com,HR,Director,2022-12-05,85645,25,EMP0001,Seattle,1
+EMP0220,Donna,Johnson,donna.johnson@company.com,Legal,Associate,2016-03-02,101025,10,EMP0019,Seattle,0
+EMP0221,Jessica,Mitchell,jessica.mitchell@company.com,Sales,VP Sales,2011-05-11,198188,20,EMP0018,Remote,0
+EMP0222,Christopher,Allen,christopher.allen@company.com,Marketing,CMO,2013-12-22,87917,0,EMP0025,Seattle,0
+EMP0223,James,Garcia,james.garcia@company.com,Engineering,Staff Engineer,2011-10-07,171799,0,EMP0035,Remote,0
+EMP0224,Robert,Moore,robert.moore@company.com,Sales,VP Sales,2017-08-24,70732,10,EMP0014,Remote,0
+EMP0225,Ashley,Nguyen,ashley.nguyen@company.com,Operations,Associate,2018-04-17,180883,15,EMP0035,Chicago,0
+EMP0226,George,Carter,george.carter@company.com,Data,Data Analyst,2020-12-11,92124,15,EMP0043,Remote,0
+EMP0227,Joseph,Wilson,joseph.wilson@company.com,Support,Senior Manager,2018-07-04,240323,10,EMP0012,Austin,0
+EMP0228,Stephanie,Campbell,stephanie.campbell@company.com,Engineering,Software Engineer,2025-08-06,131896,15,EMP0002,Austin,1
+EMP0229,Deborah,Robinson,deborah.robinson@company.com,Legal,Specialist,2016-09-08,194511,10,EMP0009,Seattle,0
+EMP0230,Andrew,Adams,andrew.adams@company.com,Data,ML Engineer,2016-07-20,107288,5,EMP0017,Chicago,1
+EMP0231,Linda,King,linda.king@company.com,Legal,Director,2014-11-04,188116,5,EMP0040,Seattle,1
+EMP0232,Katherine,Garcia,katherine.garcia@company.com,Legal,Associate,2013-02-19,77290,25,EMP0002,Denver,1
+EMP0233,Deborah,Garcia,deborah.garcia@company.com,Legal,Director,2014-03-07,189545,0,EMP0013,Chicago,0
+EMP0234,Nancy,Jackson,nancy.jackson@company.com,Legal,Director,2014-08-07,46449,15,EMP0022,Remote,1
+EMP0235,Timothy,Thompson,timothy.thompson@company.com,Support,Senior Manager,2015-04-10,168681,0,EMP0012,Remote,0
+EMP0236,Michelle,Mitchell,michelle.mitchell@company.com,Marketing,Content Manager,2010-12-14,74407,0,EMP0019,New York,0
+EMP0237,Steven,Lee,steven.lee@company.com,Finance,Director,2022-02-01,122080,5,EMP0050,Remote,1
+EMP0238,Jessica,Lee,jessica.lee@company.com,Marketing,CMO,2020-12-05,132114,10,EMP0005,Remote,1
+EMP0239,Kenneth,Clark,kenneth.clark@company.com,Marketing,Marketing Analyst,2014-09-12,52425,10,EMP0020,Remote,0
+EMP0240,John,Ramirez,john.ramirez@company.com,Product,Manager,2016-03-22,118278,15,EMP0017,New York,0
+EMP0241,Kevin,Martinez,kevin.martinez@company.com,Support,Senior Manager,2023-12-06,242375,0,EMP0004,Denver,0
+EMP0242,Donald,Mitchell,donald.mitchell@company.com,Marketing,CMO,2021-10-24,212914,0,EMP0027,Denver,0
+EMP0243,Charles,White,charles.white@company.com,Legal,Manager,2019-11-22,100324,10,EMP0045,Remote,0
+EMP0244,Paul,Campbell,paul.campbell@company.com,HR,Director,2019-05-21,165347,0,EMP0004,Denver,0
+EMP0245,Brian,Gonzalez,brian.gonzalez@company.com,Engineering,VP Engineering,2021-12-09,49104,20,EMP0005,Seattle,0
+EMP0246,Deborah,Garcia,deborah.garcia@company.com,HR,Director,2024-06-23,99665,25,EMP0024,Seattle,0
+EMP0247,Michelle,Flores,michelle.flores@company.com,Support,Specialist,2010-12-21,143991,10,EMP0047,New York,1
+EMP0248,Kevin,Walker,kevin.walker@company.com,Marketing,Marketing Analyst,2016-09-11,127844,25,EMP0032,Seattle,0
+EMP0249,Kenneth,Martinez,kenneth.martinez@company.com,Marketing,CMO,2021-09-13,78094,0,EMP0028,Austin,0
+EMP0250,Andrew,Harris,andrew.harris@company.com,Marketing,Marketing Analyst,2018-12-09,130894,15,EMP0016,Austin,0
+EMP0251,Elizabeth,Mitchell,elizabeth.mitchell@company.com,Support,Manager,2021-11-17,210597,20,EMP0047,Denver,0
+EMP0252,Carol,Walker,carol.walker@company.com,Engineering,Staff Engineer,2010-05-20,83017,0,EMP0014,Denver,1
+EMP0253,Ashley,Robinson,ashley.robinson@company.com,Product,Associate,2012-11-03,140488,20,EMP0021,Austin,0
+EMP0254,Karen,Rodriguez,karen.rodriguez@company.com,Operations,Manager,2013-05-08,203644,0,EMP0029,Denver,1
+EMP0255,Lisa,Martin,lisa.martin@company.com,Support,Associate,2015-05-03,224954,20,EMP0026,Denver,0
+EMP0256,Brian,Lewis,brian.lewis@company.com,Marketing,Brand Manager,2011-01-09,109504,20,EMP0011,New York,0
+EMP0257,Susan,Nguyen,susan.nguyen@company.com,Sales,Director Sales,2013-12-15,202669,10,EMP0019,Chicago,0
+EMP0258,Christine,Martinez,christine.martinez@company.com,Data,ML Engineer,2012-12-08,143226,15,EMP0044,Seattle,1
+EMP0259,Michael,Lee,michael.lee@company.com,Engineering,Staff Engineer,2016-06-04,247905,10,EMP0015,Remote,0
+EMP0260,Nicole,Jackson,nicole.jackson@company.com,Support,Senior Manager,2013-06-09,240064,10,EMP0043,Chicago,1
+EMP0261,Donald,Garcia,donald.garcia@company.com,Product,Specialist,2012-11-23,79697,5,EMP0048,Chicago,1
+EMP0262,Emily,Nguyen,emily.nguyen@company.com,Operations,Specialist,2012-01-24,156645,5,EMP0044,Denver,1
+EMP0263,James,Jackson,james.jackson@company.com,Operations,Senior Manager,2013-06-05,148996,10,EMP0044,Chicago,0
+EMP0264,Michelle,Harris,michelle.harris@company.com,Product,Associate,2024-04-24,152997,20,EMP0039,New York,1
+EMP0265,Mark,Robinson,mark.robinson@company.com,Support,Associate,2022-08-14,120401,10,EMP0040,Seattle,0
+EMP0266,Amanda,Walker,amanda.walker@company.com,Data,Data Engineer,2015-01-09,127138,0,EMP0034,New York,0
+EMP0267,Charles,Wilson,charles.wilson@company.com,HR,Senior Manager,2023-06-02,55787,10,EMP0014,Chicago,0
+EMP0268,Kevin,Nelson,kevin.nelson@company.com,Finance,Senior Manager,2016-11-03,155645,5,EMP0044,Austin,1
+EMP0269,Emily,Brown,emily.brown@company.com,Support,Specialist,2022-03-19,199522,5,EMP0031,Seattle,0
+EMP0270,Katherine,Nguyen,katherine.nguyen@company.com,Engineering,Senior Engineer,2025-07-22,174055,15,EMP0013,Chicago,1
+EMP0271,Nicole,Roberts,nicole.roberts@company.com,Data,Data Engineer,2010-01-04,190525,15,EMP0033,Austin,0
+EMP0272,Carol,Scott,carol.scott@company.com,Marketing,Marketing Analyst,2015-07-11,249627,10,EMP0022,New York,0
+EMP0273,Stephanie,Rivera,stephanie.rivera@company.com,Data,Data Scientist,2012-09-20,103309,25,EMP0021,Remote,0
+EMP0274,Jessica,Sanchez,jessica.sanchez@company.com,Operations,Director,2025-02-18,59080,15,EMP0023,Seattle,0
+EMP0275,Christopher,Thompson,christopher.thompson@company.com,Finance,Senior Manager,2019-11-27,244138,15,EMP0010,Austin,1
+EMP0276,Kevin,Adams,kevin.adams@company.com,Data,ML Engineer,2012-03-27,119000,15,EMP0041,Seattle,1
+EMP0277,Sandra,Lopez,sandra.lopez@company.com,Operations,Specialist,2025-03-18,65279,20,EMP0011,Austin,1
+EMP0278,Thomas,Clark,thomas.clark@company.com,HR,Manager,2016-04-02,77271,0,EMP0003,Denver,0
+EMP0279,Michael,Allen,michael.allen@company.com,Data,Analytics Manager,2021-02-07,75342,10,EMP0019,Denver,1
+EMP0280,Angela,Young,angela.young@company.com,Operations,Associate,2021-09-19,93311,20,EMP0012,Remote,1
+EMP0281,Carolyn,Thompson,carolyn.thompson@company.com,Support,Senior Manager,2018-05-10,242480,10,EMP0039,Austin,0
+EMP0282,Robert,Anderson,robert.anderson@company.com,Operations,Director,2018-06-18,72030,0,EMP0006,Austin,1
+EMP0283,Brenda,Taylor,brenda.taylor@company.com,HR,Associate,2011-03-01,156415,5,EMP0004,Chicago,1
+EMP0284,Kimberly,Carter,kimberly.carter@company.com,Finance,Specialist,2020-07-26,173957,5,EMP0002,Denver,0
+EMP0285,Joshua,Martinez,joshua.martinez@company.com,Finance,Director,2013-08-18,49594,0,EMP0012,Denver,0
+EMP0286,Lisa,White,lisa.white@company.com,Legal,Specialist,2021-12-22,76571,15,EMP0046,Remote,0
+EMP0287,Betty,Gonzalez,betty.gonzalez@company.com,Sales,Sales Manager,2022-01-22,92025,0,EMP0017,Remote,0
+EMP0288,Patricia,Rivera,patricia.rivera@company.com,Legal,Specialist,2019-07-03,216047,25,EMP0006,Austin,0
+EMP0289,Robert,Martinez,robert.martinez@company.com,Product,Manager,2020-02-27,180544,5,EMP0005,Remote,0
+EMP0290,Linda,Mitchell,linda.mitchell@company.com,HR,Senior Manager,2011-12-17,240035,0,EMP0011,Denver,0
+EMP0291,Carol,Perez,carol.perez@company.com,Operations,Senior Manager,2012-06-18,230551,0,EMP0024,Remote,0
+EMP0292,Donna,Harris,donna.harris@company.com,Sales,Director Sales,2019-04-21,79970,5,EMP0021,Seattle,1
+EMP0293,Elizabeth,Hill,elizabeth.hill@company.com,HR,Specialist,2021-11-17,133036,0,EMP0004,New York,1
+EMP0294,Barbara,Flores,barbara.flores@company.com,Product,Associate,2010-07-25,61011,15,EMP0026,Seattle,0
+EMP0295,Amanda,Lopez,amanda.lopez@company.com,Support,Senior Manager,2023-05-11,79943,20,EMP0008,Austin,0
+EMP0296,Margaret,Smith,margaret.smith@company.com,Support,Specialist,2013-08-08,114691,25,EMP0013,Austin,0
+EMP0297,Michael,Scott,michael.scott@company.com,Finance,Associate,2020-09-16,148351,15,EMP0041,Seattle,1
+EMP0298,Ashley,Nelson,ashley.nelson@company.com,Marketing,Brand Manager,2025-07-07,162225,0,EMP0030,Seattle,1
+EMP0299,Kevin,Roberts,kevin.roberts@company.com,Data,Data Analyst,2011-02-27,68855,25,EMP0005,Denver,1
+EMP0300,Karen,Thomas,karen.thomas@company.com,HR,Senior Manager,2022-03-22,166951,15,EMP0042,Austin,0
+EMP0301,John,Johnson,john.johnson@company.com,Engineering,Staff Engineer,2020-09-09,205431,10,EMP0033,Denver,1
+EMP0302,Melissa,Gonzalez,melissa.gonzalez@company.com,Finance,Manager,2014-06-26,97698,20,EMP0026,New York,1
+EMP0303,Lisa,Lewis,lisa.lewis@company.com,Finance,Director,2021-05-20,122395,15,EMP0044,Seattle,0
+EMP0304,Christopher,Flores,christopher.flores@company.com,Support,Associate,2024-10-04,112838,15,EMP0019,Denver,1
+EMP0305,Nicole,Roberts,nicole.roberts@company.com,Marketing,Marketing Analyst,2013-02-03,87832,20,EMP0021,Denver,0
+EMP0306,Michelle,Moore,michelle.moore@company.com,Support,Specialist,2017-02-26,225519,0,EMP0012,Chicago,1
+EMP0307,David,Roberts,david.roberts@company.com,Sales,VP Sales,2022-05-23,118906,25,EMP0019,Austin,1
+EMP0308,Richard,Moore,richard.moore@company.com,Finance,Senior Manager,2025-11-21,64942,15,EMP0026,Denver,1
+EMP0309,Linda,Rodriguez,linda.rodriguez@company.com,Legal,Associate,2021-12-06,218854,0,EMP0044,Seattle,1
+EMP0310,Donna,Baker,donna.baker@company.com,Legal,Director,2011-09-09,193418,25,EMP0029,Remote,0
+EMP0311,Carol,Thompson,carol.thompson@company.com,Data,Data Scientist,2024-10-16,79679,5,EMP0030,Seattle,1
+EMP0312,Rachel,Hernandez,rachel.hernandez@company.com,Sales,Director Sales,2022-07-24,221750,20,EMP0022,Chicago,0
+EMP0313,Emily,Green,emily.green@company.com,Marketing,Marketing Analyst,2025-04-14,220150,15,EMP0023,Denver,1
+EMP0314,William,Allen,william.allen@company.com,Marketing,Marketing Analyst,2021-10-08,49523,15,EMP0012,Seattle,1
+EMP0315,Patricia,Young,patricia.young@company.com,Finance,Senior Manager,2014-03-14,54744,20,EMP0027,Chicago,0
+EMP0316,Nancy,King,nancy.king@company.com,HR,Director,2023-01-24,127116,25,EMP0030,Chicago,0
+EMP0317,Amanda,Mitchell,amanda.mitchell@company.com,HR,Specialist,2022-03-04,111012,20,EMP0044,Denver,0
+EMP0318,Dorothy,Adams,dorothy.adams@company.com,Support,Director,2016-10-07,77159,20,EMP0049,Chicago,0
+EMP0319,Ashley,Garcia,ashley.garcia@company.com,HR,Manager,2023-03-21,239519,10,EMP0042,Denver,0
+EMP0320,Mark,Flores,mark.flores@company.com,Engineering,VP Engineering,2016-06-07,79826,10,EMP0023,New York,0
+EMP0321,Jessica,Perez,jessica.perez@company.com,Engineering,Software Engineer,2017-06-04,139264,15,EMP0028,Remote,0
+EMP0322,Christine,Mitchell,christine.mitchell@company.com,Product,Director,2015-07-27,109314,15,EMP0013,Seattle,0
+EMP0323,George,Williams,george.williams@company.com,Legal,Manager,2010-08-08,118585,5,EMP0014,Chicago,1
+EMP0324,Betty,Brown,betty.brown@company.com,HR,Manager,2024-05-06,106228,15,EMP0035,Remote,1
+EMP0325,Laura,Davis,laura.davis@company.com,Product,Manager,2024-12-11,166881,25,EMP0022,New York,1
+EMP0326,Carolyn,Jones,carolyn.jones@company.com,Operations,Manager,2010-01-09,199014,5,EMP0033,Denver,0
+EMP0327,Nancy,Rodriguez,nancy.rodriguez@company.com,Data,Data Scientist,2016-05-28,241112,5,EMP0025,Austin,0
+EMP0328,Brian,Torres,brian.torres@company.com,Marketing,Brand Manager,2016-08-28,178774,15,EMP0002,Denver,0
+EMP0329,Rachel,Davis,rachel.davis@company.com,Sales,Sales Manager,2012-12-21,66310,5,EMP0009,Chicago,0
+EMP0330,Jessica,Clark,jessica.clark@company.com,HR,Director,2021-09-16,71837,0,EMP0018,Denver,0
+EMP0331,Timothy,Green,timothy.green@company.com,HR,Specialist,2024-05-08,163982,0,EMP0040,New York,0
+EMP0332,Linda,Adams,linda.adams@company.com,Sales,Director Sales,2013-09-14,121408,10,EMP0023,Denver,0
+EMP0333,Sarah,Thomas,sarah.thomas@company.com,Marketing,CMO,2018-04-28,186592,15,EMP0021,Chicago,0
+EMP0334,Deborah,Moore,deborah.moore@company.com,Operations,Manager,2019-10-02,100910,25,EMP0012,Chicago,0
+EMP0335,Carolyn,Adams,carolyn.adams@company.com,Operations,Director,2010-11-09,183333,10,EMP0007,Chicago,1
+EMP0336,Linda,Lopez,linda.lopez@company.com,Operations,Specialist,2012-07-10,225241,15,EMP0013,Austin,0
+EMP0337,Amanda,Perez,amanda.perez@company.com,Sales,Sales Manager,2011-10-25,190118,25,EMP0006,Seattle,1
+EMP0338,Jennifer,Hill,jennifer.hill@company.com,Data,Data Scientist,2020-11-01,54128,20,EMP0036,Austin,0
+EMP0339,Elizabeth,Moore,elizabeth.moore@company.com,Engineering,VP Engineering,2011-06-23,190013,10,EMP0010,Denver,1
+EMP0340,Brian,Johnson,brian.johnson@company.com,Data,Analytics Manager,2025-01-20,171400,20,EMP0044,Seattle,0
+EMP0341,Paul,Carter,paul.carter@company.com,Operations,Specialist,2018-11-06,123420,25,EMP0017,New York,0
+EMP0342,Anthony,Thompson,anthony.thompson@company.com,Data,Data Engineer,2013-04-01,111341,5,EMP0007,Remote,0
+EMP0343,Mary,Campbell,mary.campbell@company.com,Sales,Director Sales,2018-02-12,181310,10,EMP0036,Chicago,1
+EMP0344,Angela,Clark,angela.clark@company.com,Support,Senior Manager,2015-04-09,63173,20,EMP0027,Remote,1
+EMP0345,Matthew,Nguyen,matthew.nguyen@company.com,HR,Senior Manager,2013-06-03,80326,10,EMP0039,New York,1
+EMP0346,Angela,Lopez,angela.lopez@company.com,Engineering,Tech Lead,2021-11-20,139070,15,EMP0028,Chicago,1
+EMP0347,Joshua,Hill,joshua.hill@company.com,Marketing,CMO,2025-10-13,63065,20,EMP0032,Austin,1
+EMP0348,Carol,Wilson,carol.wilson@company.com,Sales,Sales Rep,2024-07-12,240104,0,EMP0036,Denver,0
+EMP0349,Sarah,Campbell,sarah.campbell@company.com,Finance,Associate,2023-10-22,196033,5,EMP0042,Austin,1
+EMP0350,Barbara,Walker,barbara.walker@company.com,Legal,Director,2019-03-13,192355,20,EMP0009,Seattle,1
+EMP0351,Patricia,Thomas,patricia.thomas@company.com,Operations,Associate,2016-11-26,218258,10,EMP0019,Remote,0
+EMP0352,Timothy,Scott,timothy.scott@company.com,HR,Manager,2013-08-15,161046,20,EMP0035,Seattle,1
+EMP0353,Karen,Carter,karen.carter@company.com,Operations,Senior Manager,2015-05-22,137403,5,EMP0026,Seattle,1
+EMP0354,Stephanie,Mitchell,stephanie.mitchell@company.com,Product,Manager,2022-09-13,147815,15,EMP0026,Seattle,0
+EMP0355,Angela,Davis,angela.davis@company.com,Support,Director,2013-06-13,159243,20,EMP0048,New York,1
+EMP0356,Jessica,Wilson,jessica.wilson@company.com,Legal,Manager,2023-09-24,236919,5,EMP0048,New York,0
+EMP0357,Susan,Clark,susan.clark@company.com,HR,Specialist,2019-10-18,100262,0,EMP0009,Denver,1
+EMP0358,Carol,Lopez,carol.lopez@company.com,Engineering,Tech Lead,2021-11-19,226555,25,EMP0021,Chicago,0
+EMP0359,Jessica,Davis,jessica.davis@company.com,Legal,Manager,2018-06-02,162224,20,EMP0044,Austin,0
+EMP0360,Ashley,Brown,ashley.brown@company.com,Support,Manager,2010-06-04,179086,10,EMP0016,New York,0
+EMP0361,Karen,Walker,karen.walker@company.com,Operations,Manager,2022-10-11,124771,15,EMP0008,Austin,1
+EMP0362,Karen,Gonzalez,karen.gonzalez@company.com,Support,Senior Manager,2014-12-18,147138,10,EMP0009,Remote,0
+EMP0363,Jessica,Baker,jessica.baker@company.com,Marketing,CMO,2016-11-10,49502,0,EMP0022,Austin,0
+EMP0364,Thomas,Hill,thomas.hill@company.com,Sales,Sales Manager,2021-03-01,199852,15,EMP0028,Denver,0
+EMP0365,Charles,Allen,charles.allen@company.com,Legal,Associate,2021-12-11,228852,15,EMP0046,Remote,0
+EMP0366,Joseph,Lewis,joseph.lewis@company.com,Finance,Specialist,2015-02-06,158225,20,EMP0031,Seattle,1
+EMP0367,Donna,Anderson,donna.anderson@company.com,Data,Data Scientist,2018-06-03,175839,0,EMP0046,Austin,0
+EMP0368,Thomas,Johnson,thomas.johnson@company.com,Legal,Manager,2014-08-01,127229,15,EMP0016,Austin,0
+EMP0369,Thomas,Roberts,thomas.roberts@company.com,Operations,Manager,2017-03-26,100806,20,EMP0010,Seattle,1
+EMP0370,Katherine,Carter,katherine.carter@company.com,Marketing,CMO,2024-01-09,90897,5,EMP0005,Denver,1
+EMP0371,Jennifer,Lee,jennifer.lee@company.com,Product,Director,2022-08-06,80747,15,EMP0037,Austin,1
+EMP0372,Nicole,Martinez,nicole.martinez@company.com,Finance,Manager,2016-08-22,189206,0,EMP0008,New York,0
+EMP0373,Kenneth,Hernandez,kenneth.hernandez@company.com,HR,Director,2018-06-25,214789,5,EMP0007,Chicago,0
+EMP0374,Michael,Ramirez,michael.ramirez@company.com,Marketing,Brand Manager,2020-06-24,93674,25,EMP0027,Denver,0
+EMP0375,Margaret,Perez,margaret.perez@company.com,Engineering,Tech Lead,2017-02-15,183420,5,EMP0022,Remote,0
+EMP0376,Susan,Lee,susan.lee@company.com,Support,Senior Manager,2022-09-22,209974,25,EMP0015,Denver,0
+EMP0377,Donald,Green,donald.green@company.com,Legal,Senior Manager,2012-05-21,167949,5,EMP0034,New York,0
+EMP0378,Matthew,Martinez,matthew.martinez@company.com,Support,Specialist,2011-10-23,55763,15,EMP0020,New York,1
+EMP0379,Paul,White,paul.white@company.com,Marketing,CMO,2016-06-15,67865,0,EMP0034,Remote,0
+EMP0380,Thomas,Lewis,thomas.lewis@company.com,Marketing,Brand Manager,2017-08-18,233722,5,EMP0010,Austin,1
+EMP0381,Robert,Hall,robert.hall@company.com,Product,Manager,2020-05-08,240209,20,EMP0015,Chicago,1
+EMP0382,Mark,Sanchez,mark.sanchez@company.com,Finance,Manager,2011-07-25,121579,5,EMP0027,Remote,0
+EMP0383,Charles,Green,charles.green@company.com,Legal,Associate,2025-12-24,191009,25,EMP0019,Chicago,0
+EMP0384,Mark,Scott,mark.scott@company.com,Operations,Senior Manager,2024-01-22,123200,25,EMP0026,Denver,0
+EMP0385,Rachel,Wilson,rachel.wilson@company.com,Product,Specialist,2024-06-10,247956,25,EMP0018,New York,0
+EMP0386,Laura,Brown,laura.brown@company.com,Operations,Associate,2010-07-02,71927,25,EMP0032,New York,1
+EMP0387,Andrew,Martinez,andrew.martinez@company.com,Marketing,Marketing Director,2015-12-23,239691,20,EMP0043,New York,0
+EMP0388,Charles,Nelson,charles.nelson@company.com,Product,Specialist,2024-02-04,51854,20,EMP0015,Seattle,0
+EMP0389,George,Lee,george.lee@company.com,Sales,VP Sales,2020-07-11,160478,15,EMP0030,New York,0
+EMP0390,Brian,Nelson,brian.nelson@company.com,Marketing,Marketing Director,2014-12-27,245554,5,EMP0036,Seattle,1
+EMP0391,Matthew,Jones,matthew.jones@company.com,Support,Director,2024-04-03,101912,20,EMP0022,Remote,0
+EMP0392,Amanda,King,amanda.king@company.com,Product,Specialist,2018-03-23,82612,20,EMP0017,Denver,1
+EMP0393,Carol,Miller,carol.miller@company.com,HR,Manager,2025-07-23,91255,0,EMP0014,Seattle,0
+EMP0394,Donald,Garcia,donald.garcia@company.com,Data,Analytics Manager,2011-09-24,118223,15,EMP0032,Remote,0
+EMP0395,Samantha,Sanchez,samantha.sanchez@company.com,Data,Data Engineer,2020-12-16,146803,10,EMP0021,Remote,0
+EMP0396,George,Mitchell,george.mitchell@company.com,Support,Manager,2023-12-24,146019,15,EMP0049,Seattle,1
+EMP0397,Timothy,Clark,timothy.clark@company.com,Marketing,CMO,2023-01-20,45696,20,EMP0033,Chicago,0
+EMP0398,David,Hill,david.hill@company.com,Data,Data Analyst,2022-02-03,228841,10,EMP0033,Denver,1
+EMP0399,Sandra,Martinez,sandra.martinez@company.com,Support,Associate,2025-08-11,146893,15,EMP0032,Seattle,1
+EMP0400,Mark,Mitchell,mark.mitchell@company.com,Support,Associate,2013-06-11,66290,20,EMP0023,Remote,1
+EMP0401,Christopher,Mitchell,christopher.mitchell@company.com,Operations,Manager,2025-06-27,90929,10,EMP0027,Seattle,1
+EMP0402,Laura,Adams,laura.adams@company.com,Sales,Sales Rep,2024-11-17,76036,15,EMP0037,Remote,1
+EMP0403,Jessica,Wright,jessica.wright@company.com,Data,Data Engineer,2017-04-22,99833,20,EMP0038,Remote,1
+EMP0404,Melissa,Torres,melissa.torres@company.com,Engineering,VP Engineering,2019-04-08,194602,10,EMP0043,New York,0
+EMP0405,Kimberly,Mitchell,kimberly.mitchell@company.com,HR,Associate,2024-09-13,192795,25,EMP0022,New York,0
+EMP0406,Lisa,Green,lisa.green@company.com,Legal,Director,2010-01-08,122956,0,EMP0011,Denver,1
+EMP0407,Susan,Walker,susan.walker@company.com,Engineering,VP Engineering,2019-03-06,204134,10,EMP0042,Remote,0
+EMP0408,Thomas,Green,thomas.green@company.com,Operations,Director,2024-03-07,121157,25,EMP0018,Austin,0
+EMP0409,Ashley,Green,ashley.green@company.com,Data,Analytics Manager,2014-07-23,79157,0,EMP0026,New York,0
+EMP0410,Linda,Walker,linda.walker@company.com,Data,ML Engineer,2020-05-06,141199,15,EMP0016,Seattle,1
+EMP0411,Carol,Hernandez,carol.hernandez@company.com,Sales,Account Executive,2011-06-08,101448,10,EMP0021,Seattle,0
+EMP0412,Nicole,Jones,nicole.jones@company.com,Finance,Director,2016-09-11,68375,20,EMP0008,Seattle,0
+EMP0413,Carol,Baker,carol.baker@company.com,Marketing,Content Manager,2011-08-05,47793,5,EMP0019,Seattle,1
+EMP0414,Brenda,Martin,brenda.martin@company.com,Engineering,Staff Engineer,2025-11-13,58737,10,EMP0026,Austin,1
+EMP0415,Barbara,Smith,barbara.smith@company.com,Operations,Associate,2012-01-06,112514,10,EMP0020,Seattle,0
+EMP0416,Donald,Roberts,donald.roberts@company.com,HR,Associate,2020-04-10,216158,5,EMP0013,Remote,0
+EMP0417,Robert,Scott,robert.scott@company.com,Product,Senior Manager,2014-08-10,115767,25,EMP0026,Austin,0
+EMP0418,Anthony,Gonzalez,anthony.gonzalez@company.com,Product,Senior Manager,2024-03-21,115071,20,EMP0042,Chicago,0
+EMP0419,Timothy,Walker,timothy.walker@company.com,Sales,Sales Rep,2014-05-19,151528,5,EMP0001,Seattle,1
+EMP0420,Richard,Walker,richard.walker@company.com,HR,Director,2015-02-12,150753,5,EMP0043,Chicago,1
+EMP0421,Sarah,Taylor,sarah.taylor@company.com,Support,Manager,2020-08-01,236460,5,EMP0002,Chicago,0
+EMP0422,Linda,Williams,linda.williams@company.com,Sales,VP Sales,2021-02-27,107918,25,EMP0045,Denver,1
+EMP0423,Daniel,Anderson,daniel.anderson@company.com,Data,ML Engineer,2010-06-21,172719,15,EMP0049,Seattle,0
+EMP0424,Mary,Wilson,mary.wilson@company.com,Data,ML Engineer,2025-11-12,126265,5,EMP0030,Denver,0
+EMP0425,Matthew,Walker,matthew.walker@company.com,Product,Senior Manager,2020-02-14,161135,0,EMP0047,Denver,1
+EMP0426,Christopher,Williams,christopher.williams@company.com,Engineering,Staff Engineer,2022-10-09,222174,0,EMP0025,Austin,0
+EMP0427,Karen,Hill,karen.hill@company.com,Finance,Director,2013-05-19,87199,25,EMP0037,Chicago,0
+EMP0428,Carol,Wright,carol.wright@company.com,Sales,Sales Rep,2012-05-20,227015,10,EMP0021,Austin,0
+EMP0429,Katherine,Mitchell,katherine.mitchell@company.com,Legal,Associate,2010-02-16,88585,0,EMP0039,Seattle,0
+EMP0430,Mark,Smith,mark.smith@company.com,Marketing,CMO,2023-10-04,228435,15,EMP0034,Remote,0
+EMP0431,Rachel,Mitchell,rachel.mitchell@company.com,Engineering,Tech Lead,2012-11-24,90008,25,EMP0008,Seattle,0
+EMP0432,Paul,Allen,paul.allen@company.com,Engineering,VP Engineering,2016-12-25,135011,20,EMP0039,Remote,1
+EMP0433,Barbara,Johnson,barbara.johnson@company.com,Engineering,Staff Engineer,2011-08-21,77657,5,EMP0017,Denver,0
+EMP0434,Jennifer,Rivera,jennifer.rivera@company.com,Marketing,Marketing Analyst,2020-05-06,199705,10,EMP0028,Seattle,1
+EMP0435,Patricia,Smith,patricia.smith@company.com,HR,Associate,2016-12-11,130941,15,EMP0027,Seattle,0
+EMP0436,Christine,Thompson,christine.thompson@company.com,Product,Director,2015-11-14,168841,0,EMP0020,New York,1
+EMP0437,Thomas,Roberts,thomas.roberts@company.com,Sales,Sales Manager,2015-07-28,66349,5,EMP0029,Denver,1
+EMP0438,Charles,Smith,charles.smith@company.com,HR,Director,2010-06-10,158131,20,EMP0012,Austin,0
+EMP0439,Carolyn,Lewis,carolyn.lewis@company.com,Support,Manager,2012-09-07,225235,5,EMP0019,Remote,0
+EMP0440,Christopher,Lewis,christopher.lewis@company.com,Engineering,Senior Engineer,2025-01-05,134861,10,EMP0034,Seattle,1
+EMP0441,Deborah,Gonzalez,deborah.gonzalez@company.com,Operations,Associate,2012-12-16,48778,10,EMP0029,New York,0
+EMP0442,Elizabeth,Sanchez,elizabeth.sanchez@company.com,HR,Director,2022-03-01,93674,10,EMP0049,Seattle,0
+EMP0443,Kevin,Sanchez,kevin.sanchez@company.com,Finance,Senior Manager,2010-12-15,110364,20,EMP0029,Seattle,0
+EMP0444,Katherine,Wilson,katherine.wilson@company.com,Legal,Specialist,2015-04-21,99116,25,EMP0028,Chicago,0
+EMP0445,Donald,Mitchell,donald.mitchell@company.com,Data,ML Engineer,2014-08-28,54108,5,EMP0034,Austin,1
+EMP0446,Robert,Anderson,robert.anderson@company.com,Support,Manager,2025-01-21,81317,25,EMP0040,New York,1
+EMP0447,Brenda,Harris,brenda.harris@company.com,Engineering,Software Engineer,2014-12-20,173316,25,EMP0017,Austin,1
+EMP0448,Carolyn,Baker,carolyn.baker@company.com,Engineering,Staff Engineer,2010-03-11,215578,25,EMP0004,Chicago,1
+EMP0449,Richard,Johnson,richard.johnson@company.com,Legal,Manager,2011-07-01,96246,10,EMP0002,Seattle,0
+EMP0450,Paul,Carter,paul.carter@company.com,Support,Associate,2016-07-19,89887,10,EMP0027,New York,0
+EMP0451,George,Scott,george.scott@company.com,Support,Director,2013-06-18,232851,0,EMP0017,Chicago,1
+EMP0452,Nicole,Smith,nicole.smith@company.com,Legal,Director,2022-09-19,241852,20,EMP0016,Austin,0
+EMP0453,Laura,Carter,laura.carter@company.com,Operations,Associate,2019-07-26,180696,10,EMP0020,Chicago,0
+EMP0454,Katherine,Ramirez,katherine.ramirez@company.com,Legal,Specialist,2014-01-18,160138,5,EMP0007,Chicago,1
+EMP0455,Sandra,Lewis,sandra.lewis@company.com,Product,Associate,2020-12-17,183867,0,EMP0017,Remote,0
+EMP0456,Patricia,Campbell,patricia.campbell@company.com,HR,Associate,2019-03-15,120583,20,EMP0021,Austin,1
+EMP0457,Robert,Nelson,robert.nelson@company.com,Marketing,Brand Manager,2016-07-26,174931,25,EMP0002,Chicago,0
+EMP0458,Thomas,Jackson,thomas.jackson@company.com,HR,Director,2010-04-02,185570,5,EMP0048,Austin,0
+EMP0459,Michelle,Johnson,michelle.johnson@company.com,Data,Data Engineer,2017-02-22,92988,25,EMP0003,New York,1
+EMP0460,Charles,Thompson,charles.thompson@company.com,Sales,VP Sales,2024-01-22,123788,5,EMP0022,Chicago,0
+EMP0461,Linda,Hill,linda.hill@company.com,Support,Associate,2011-07-16,175104,15,EMP0010,Seattle,0
+EMP0462,Jennifer,Thomas,jennifer.thomas@company.com,Legal,Associate,2024-06-21,131964,5,EMP0039,Remote,0
+EMP0463,Anthony,Roberts,anthony.roberts@company.com,Operations,Senior Manager,2015-05-20,58601,10,EMP0011,Chicago,1
+EMP0464,Daniel,Wilson,daniel.wilson@company.com,Sales,Sales Rep,2023-08-21,66019,25,EMP0026,Remote,1
+EMP0465,Angela,Young,angela.young@company.com,Data,Data Scientist,2011-09-26,137316,25,EMP0027,Chicago,1
+EMP0466,Patricia,Martinez,patricia.martinez@company.com,Finance,Specialist,2019-03-22,147035,5,EMP0032,Chicago,0
+EMP0467,Andrew,Clark,andrew.clark@company.com,Marketing,Marketing Director,2022-04-05,203476,25,EMP0008,Chicago,0
+EMP0468,Michelle,Rodriguez,michelle.rodriguez@company.com,Legal,Manager,2020-02-07,138588,25,EMP0021,Denver,0
+EMP0469,Amanda,Allen,amanda.allen@company.com,Operations,Senior Manager,2021-01-19,78448,10,EMP0009,Seattle,0
+EMP0470,Kenneth,Hall,kenneth.hall@company.com,Data,Data Engineer,2011-05-14,66136,0,EMP0045,Remote,1
+EMP0471,Andrew,Lewis,andrew.lewis@company.com,Support,Director,2014-04-03,82801,10,EMP0024,Chicago,0
+EMP0472,Donna,Hall,donna.hall@company.com,Product,Senior Manager,2025-10-07,74533,20,EMP0042,Denver,0
+EMP0473,Nicole,Davis,nicole.davis@company.com,Engineering,VP Engineering,2018-04-01,57221,25,EMP0021,Denver,0
+EMP0474,Nancy,Adams,nancy.adams@company.com,Marketing,Brand Manager,2018-06-20,196976,10,EMP0039,Austin,1
+EMP0475,Patricia,Hill,patricia.hill@company.com,Product,Senior Manager,2017-04-24,200816,15,EMP0018,Denver,0
+EMP0476,Christine,Taylor,christine.taylor@company.com,Sales,VP Sales,2020-05-19,170140,15,EMP0027,Denver,1
+EMP0477,Joshua,Anderson,joshua.anderson@company.com,Product,Associate,2019-10-06,225119,0,EMP0036,Remote,0
+EMP0478,William,Perez,william.perez@company.com,Data,ML Engineer,2021-05-08,158543,20,EMP0010,Seattle,1
+EMP0479,Robert,Green,robert.green@company.com,Product,Specialist,2016-02-15,201904,20,EMP0027,New York,0
+EMP0480,Laura,Thompson,laura.thompson@company.com,Marketing,CMO,2016-02-06,165428,20,EMP0014,Seattle,0
+EMP0481,Mark,Campbell,mark.campbell@company.com,Marketing,Content Manager,2025-08-18,111311,20,EMP0021,Seattle,0
+EMP0482,Andrew,Young,andrew.young@company.com,HR,Specialist,2021-10-19,123454,5,EMP0032,Austin,0
+EMP0483,Joshua,Allen,joshua.allen@company.com,Finance,Senior Manager,2015-01-06,101300,10,EMP0033,Remote,1
+EMP0484,Michelle,Scott,michelle.scott@company.com,Product,Senior Manager,2013-08-23,45201,0,EMP0033,Chicago,0
+EMP0485,Joshua,Allen,joshua.allen@company.com,Legal,Senior Manager,2023-08-01,222118,10,EMP0021,Seattle,0
+EMP0486,David,Adams,david.adams@company.com,Marketing,CMO,2011-07-11,158342,25,EMP0048,Seattle,1
+EMP0487,William,Roberts,william.roberts@company.com,Data,Analytics Manager,2023-02-15,84037,0,EMP0030,Denver,1
+EMP0488,Amanda,Lee,amanda.lee@company.com,Marketing,Marketing Analyst,2024-01-06,149353,5,EMP0037,Austin,1
+EMP0489,Carolyn,Brown,carolyn.brown@company.com,Product,Associate,2025-12-21,222924,20,EMP0044,Denver,1
+EMP0490,Kevin,Adams,kevin.adams@company.com,Finance,Specialist,2020-11-23,243625,10,EMP0037,Denver,1
+EMP0491,Anthony,Rivera,anthony.rivera@company.com,Support,Specialist,2015-01-05,166142,25,EMP0029,Remote,0
+EMP0492,Steven,Lopez,steven.lopez@company.com,Sales,Director Sales,2025-01-27,226089,0,EMP0003,New York,0
+EMP0493,Joseph,Rivera,joseph.rivera@company.com,Legal,Manager,2014-03-15,148507,10,EMP0022,Chicago,1
+EMP0494,Mark,Nguyen,mark.nguyen@company.com,Sales,Sales Rep,2015-01-28,172900,20,EMP0014,Seattle,0
+EMP0495,Emily,Davis,emily.davis@company.com,Data,Data Engineer,2011-11-06,184611,10,EMP0020,Seattle,0
+EMP0496,Kimberly,Martinez,kimberly.martinez@company.com,Data,Data Engineer,2012-02-25,155941,10,EMP0030,Remote,0
+EMP0497,Stephanie,Brown,stephanie.brown@company.com,Operations,Associate,2013-05-25,212839,5,EMP0032,Remote,0
+EMP0498,Donald,Jones,donald.jones@company.com,Operations,Director,2018-06-01,46663,5,EMP0004,Remote,1
+EMP0499,Brian,Green,brian.green@company.com,Marketing,Brand Manager,2021-01-10,67666,25,EMP0022,New York,1
+EMP0500,Anthony,Hall,anthony.hall@company.com,Product,Senior Manager,2013-09-08,169155,25,EMP0027,Chicago,0
